@@ -1,38 +1,96 @@
 # CI/CD Tools and Practices Final Project Template
 
-This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
+## Project Name: ci-cd-final-project
 
-## Usage
+This repository contains the final project for the IBM Coursera course **CI/CD Tools and Practices**.
 
-This repository is to be used as a template to create your own repository in your own GitHub account. No need to Fork it as it has been set up as a Template. This will avoid confusion when making Pull Requests in the future.
+## Project Overview
 
-From the GitHub **Code** page, press the green **Use this template** button to create your own repository from this template.
+This project focuses on implementing Continuous Integration and Continuous Delivery (CI/CD) for a Python-based RESTful microservice using GitHub Actions, Tekton, and OpenShift Pipelines.
 
-Name your repo: `ci-cd-final-project`.
+## Objectives
+
+- Automate continuous integration using GitHub Actions.
+- Perform automated code linting using Flake8.
+- Execute unit tests using Nose.
+- Create reusable Tekton tasks.
+- Build container images using Buildah.
+- Deploy the application to an OpenShift cluster.
+
+## Technologies Used
+
+- Python
+- Flask
+- GitHub Actions
+- Flake8
+- Nose
+- Tekton
+- OpenShift
+- Kubernetes
+- Buildah
 
 ## Setup
 
-After entering the lab environment you will need to run the `setup.sh` script in the `./bin` folder to install the prerequisite software.
+Clone the repository:
+
+```bash
+git clone https://github.com/SadgunaPrabhath/ci-cd-final-project.git
+cd ci-cd-final-project
+```
+
+Install the prerequisite software:
 
 ```bash
 bash bin/setup.sh
 ```
 
-Then you must exit the shell and start a new one for the Python virtual environment to be activated.
+Exit the shell and open a new terminal to activate the Python virtual environment:
 
 ```bash
 exit
 ```
 
-## Tasks
+## Continuous Integration
 
+The GitHub Actions workflow is designed to perform the following steps:
+
+1. Checkout the source code.
+2. Install project dependencies.
+3. Perform linting with Flake8.
+4. Run unit tests with Nose.
+
+## Continuous Delivery
+
+The planned OpenShift pipeline consists of:
+
+1. Cleanup workspace.
+2. Clone GitHub repository.
+3. Perform Flake8 linting.
+4. Execute Nose unit tests.
+5. Build container image using Buildah.
+6. Deploy the application to OpenShift.
+
+## Project Files
+
+- `.github/workflows/workflow.yml` - GitHub Actions workflow.
+- `.tekton/tasks.yml` - Tekton task definitions.
+- `requirements.txt` - Python dependencies.
+- `README.md` - Project documentation.
 
 ## License
 
-Licensed under the Apache License. See [LICENSE](/LICENSE)
+Licensed under the Apache License. See [LICENSE](/LICENSE).
 
 ## Author
 
-Skills Network
+**Sadguna Prabhath**
 
-## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+GitHub: [SadgunaPrabhath](https://github.com/SadgunaPrabhath)
+
+## Acknowledgements
+
+IBM Skills Network and Coursera for providing the original project template and learning resources.
+
+---
+
+© IBM Corporation 2023. All rights reserved.
